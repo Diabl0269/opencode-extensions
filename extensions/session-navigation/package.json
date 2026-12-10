@@ -1,0 +1,28 @@
+{
+  "name": "opencode-session-navigation",
+  "version": "0.1.0",
+  "description": "Use browser mouse Back and Forward buttons to navigate OpenCode tab history",
+  "type": "module",
+  "license": "MIT",
+  "author": "Diabl0269",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Diabl0269/opencode-extensions.git",
+    "directory": "extensions/session-navigation"
+  },
+  "exports": {
+    "./tui": "./src/tui.ts",
+    "./gui-experimental": "./gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "gui-experimental.cjs",
+    "README.md"
+  ],
+  "dependencies": {
+    "@opencode/plugin": "latest"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  }
+}
